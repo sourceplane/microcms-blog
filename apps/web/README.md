@@ -2,8 +2,7 @@
 
 A blog whose content lives in microCMS, from Vercel's
 [Next.js Blog with microCMS](https://github.com/microcmsio/simple-blog-with-microcms)
-(microCMS's Simple Blog template, MIT, demo at
-https://simple-blog-with-microcms.vercel.app/), running on Cloudflare Workers +
+(microCMS's Simple Blog template, MIT), running on Cloudflare Workers +
 Static Assets:
 
 - Posts, tags and writers in a microCMS service's three list APIs
